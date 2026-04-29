@@ -10,7 +10,7 @@ import { useEffect } from 'react';
 
 function redirect(){
   window.open(
-    "https://drive.google.com/file/d/1CqxFJcaA8yHHYiUh5F-j3HoI3yiXaFR8/view?usp=sharing"
+    "https://drive.google.com/file/d/16MnmtFf6HQFvDSxVs324ompLVcRVETdR/view?usp=sharing"
   );
 }
 const Home = () => {
