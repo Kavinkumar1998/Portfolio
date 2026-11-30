@@ -11,7 +11,7 @@ const Footer = () => {
           <span>© {currentYear} Kavinkumar R. All Rights Reserved.</span>
         </div>
         <div className="footer-right font-mono">
-          <span>Salem / Chennai, India · Full Stack & AI Engineer</span>
+          <span>Dindigul / Chennai, India · Full Stack & AI Engineer</span>
         </div>
       </div>
     </footer>
