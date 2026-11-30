@@ -1,12 +1,21 @@
-import React from 'react'
-import "./Footer.css";
+import React from 'react';
+import './Footer.css';
+
 const Footer = () => {
   const currentYear = new Date().getFullYear();
-  return (
-    <div className="footer-main">
-      <div className="details">© {currentYear} Kavin Kumar. All Rights Reserved.</div>
-    </div>
-  )
-}
 
-export default Footer
+  return (
+    <footer className="footer-bar">
+      <div className="footer-container">
+        <div className="footer-left">
+          <span>© {currentYear} Kavinkumar R. All Rights Reserved.</span>
+        </div>
+        <div className="footer-right font-mono">
+          <span>Salem / Chennai, India · Full Stack & AI Engineer</span>
+        </div>
+      </div>
+    </footer>
+  );
+};
+
+export default Footer;
